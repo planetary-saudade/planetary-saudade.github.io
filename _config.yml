@@ -6,7 +6,7 @@ title: Masayuki Inai (稲井 雅之) # the website title (if blank, full name wi
 first_name: Masayuki
 middle_name: 
 last_name: Inai (稲井 雅之)
-keywords: (exo)planatary geophysics # add your own keywords or leave empty
+keywords: Masayuki Inai, 稲井雅之, exoplanets, planetary science, planetary atmospheres, University of Toronto, (exo)planatary geophysics # add your own keywords or leave empty
 icon: 🔭 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://planetary-saudade.github.io # the base hostname & protocol for your site
@@ -61,8 +61,8 @@ max_width: 1000px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
-serve_schema_org: false # Include Schema.org in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
+serve_schema_org: true # Include Schema.org in the HTML head
 og_image: # The site-wide (default for all links) Open Graph preview image
 
 # -----------------------------------------------------------------------------
